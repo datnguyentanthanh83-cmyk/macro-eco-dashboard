@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-06 09:30:38 ICT",
-  "asOfUnix": 1796524238,
+  "asOf": "2026-12-06 17:46:43 ICT",
+  "asOfUnix": 1796554003,
   "provider": "Investing.com (vs prior close) + er-api FX",
   "quotes": {
     "usdvnd": {
