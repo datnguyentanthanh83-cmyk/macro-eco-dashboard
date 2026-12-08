@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-08 05:46:13 ICT",
-  "asOfUnix": 1796683573,
+  "asOf": "2026-12-08 14:54:20 ICT",
+  "asOfUnix": 1796716460,
   "provider": "Investing.com (vs prior close) + er-api FX",
   "quotes": {
     "usdvnd": {
-      "price": 26063.174101,
+      "price": 26002.526033,
       "prevClose": 25994.936845,
-      "chgPct": 0.2625021034168254,
-      "chgAbs": 68.23725600000034,
+      "chgPct": 0.029194869928902505,
+      "chgAbs": 7.589187999998103,
       "source": "er-api"
     }
   },
